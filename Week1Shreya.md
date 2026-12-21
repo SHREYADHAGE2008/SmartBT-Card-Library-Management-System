@@ -1,0 +1,7 @@
+Task : Existing System Analysis
+
+During the first week, I concentrated on studying and analysing the existing manual library record management system. I examined the general process followed for maintaining student information, BT Card details and book issue and return records. The study mainly focused on understanding how information is recorded, stored, searched and updated using physical registers and documents.
+
+In the existing system, library staff maintain student and BT Card information manually. Whenever a new record is created or an existing record needs modification, the required details are entered into physical registers. Similarly, book issue dates and expected return dates are maintained through manual record entries. Retrieving specific information requires searching through the available records, which increases the time and effort involved in routine library operations.
+
+During the analysis, I identified several limitations of this approach, including excessive paperwork, time-consuming searching, difficulty in updating information and the possibility of incorrect or duplicate entries. Physical records also require proper storage and maintenance and may become damaged, misplaced or difficult to retrieve over time. These limitations can affect the accuracy and efficiency of library record management, particularly when the number of students and records increases.

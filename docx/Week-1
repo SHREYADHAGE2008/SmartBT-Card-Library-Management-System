@@ -1,1 +1,50 @@
+Week 1 Group Documentation 
+ 
+Project Title: 	Group: G-14 
+BT Card Library Management System
+Institute: 	Panjabrao Deshmukh Polytechnic, Amravati 
+Department: 	Computer Engineering 
+Milestone: 	Week 1 – Project Selection and Problem Definition
+Reporting Period: 	16–30 December 2026 
+Group Members: 	Purva Mugal, Chanchal Kubade, Laxmi Belsare, Shreya Dhage  
+Project Guide: 	Ku. S. S. Patil  
+
+1.	Individual Contribution – Laxmi Belsare 
+1.	Task Assigned: Project Background and Problem Identification
+
+	Work Completed
+
+During the first week of our project, I started by understanding how the library manages student information and BT Card records. Before deciding what we should develop, I wanted to know how the existing library system works and what difficulties library staff face while maintaining records. I observed that most of the information is maintained through registers, paperwork and other physical documents. These records include student details, BT Card information and other library-related information.
+While studying this process, I realized that maintaining all these records manually is not always easy. Library staff have to write and manage a large amount of information in registers. Whenever they need details of a particular student or BT Card, they have to search through the registers. Sometimes, finding one particular record takes more time, especially when there are many students and entries.
+I also noticed that updating information in the existing system can be difficult. If any student detail or BT Card information needs to be changed, the staff have to make corrections manually. Sometimes, it becomes confusing to manage old and updated information separately. There is also a possibility of mistakes while writing details by hand. Some information may be entered incorrectly, left incomplete or recorded more than once.
+Another problem I considered was the storage and maintenance of physical records. As the number of students increases, the number of registers and documents also increases. These records need proper storage space and regular maintenance. Sometimes, finding old information becomes difficult, and there is also a possibility that some important documents may get damaged or misplaced.
+After understanding these problems, I started thinking about how we could make this process easier with the help of a computerized system. Instead of maintaining all the information in physical registers, we can store it digitally so that library staff can access and manage records whenever required.
+Based on this understanding, I decided to work on the idea of a BT Card Management System for College Libraries as our project. The main purpose of this system is to make the process of maintaining BT Card and student information easier and more organized. Through this system, authorized library staff will be able to add new records, view existing records, update information, delete unnecessary records and search for particular student details.
+I also considered which information should be included in our system, such as the BT Card number, student name, student details, card issue date and book return date. Maintaining these details in one place will make it easier to find the required information without checking multiple registers. The system will also maintain due date history so that previous records can be referred to whenever needed.
+While working on this task, I understood that the first step in developing any project is to identify the problem properly. If we understand the problems of the existing system, it becomes easier to decide what features should be included in the new system. This activity helped me get a clear idea about why we selected this project and how it can be useful in managing library records.
+
+	Initial Comparison
+
+Before finalizing our project, I considered a few ideas related to college and library management. I wanted to select a project that would solve a practical problem and could be developed within our available time and resources. I considered the following three ideas and compared them based on their usefulness, development effort and future scope.
+
+Project Ideas	Usefulness (1–5)	Ease of Development (1–5)	Future Scope (1–5)
+BT Card Management System	5	4	5
+Online Book Management System	4	4	4
+Student Record Management System	4	5	4
+
+Comparison and Selection :-
+
+1.	BT Card Management System: This system focuses on maintaining student BT Card details and related library records. It can help reduce manual paperwork and make searching and updating records easier.
+2.	Online Book Management System: This system mainly focuses on managing book information, availability and issue-related details. It is useful for organizing book records but does not specifically focus on BT Card management.
+3.	Student Record Management System: This system is used to maintain student information digitally. It can make student record management easier, but its scope is broader than the specific library-related problem we wanted to address.
+
+Final Selection
+After comparing these ideas, I found the BT Card Management System more suitable for our project because it focuses on the difficulties involved in maintaining BT Card and student-related library records. It also provides scope for including different features such as adding, viewing, updating, deleting and searching records. Therefore, we selected the BT Card Management System for College Libraries as our proposed project.
+
+
+
+	Outcome
+Through this task, I understood the existing manual library record management process and identified the difficulties faced while maintaining BT Card and student information. I found that searching for records, updating details, maintaining physical documents and managing a large number of entries can take additional time and effort.
+After studying these problems, I understood the need for a computerized system that can make library record management easier and more systematic. This became the basic reason for selecting the BT Card Management System for College Libraries as our project. The information collected during this week will help us decide the requirements and features that we need to include in our proposed system.
+
 

@@ -79,4 +79,36 @@ After analysing the existing manual system, the following limitations were ident
 The existing manual library management system was successfully studied and analysed. The analysis helped identify the major problems associated with maintaining student information, BT Card details and book issue and return records manually.
 The identified limitations highlighted the need for a computerized system that can make record management easier, faster and more organized. This analysis provided a foundation for understanding the requirements and planning the development of the proposed BT Card Library Management System.
 
+Member-3
+
+1.	Individual Contribution – Purva Mugal
+ 
+1.	Task Assigned: Proposed System and Functional Requirements
+
+	Work Completed
+
+During the first week, I focused on understanding the requirements of the proposed BT Card Library Management System and identifying the functionalities necessary for its development. The proposed project is a web-based application designed to provide a centralized platform for managing BT Card details, student information and related library records efficiently.
+
+I studied the possible modules required for the application and identified the major functionalities of the system. The proposed application will include a login module to provide access to authorized users, a BT Card Management module to add, view, update and delete BT Card records, and a Student Management module to maintain student information. It will also include a Book Issue and Return Management module to maintain book-related information, including issue dates and expected return dates.
+
+Additionally, I identified the requirement for a search facility that will allow authorized users to retrieve student and BT Card information conveniently. The system will organize records in a centralized manner, making information management easier and reducing the need for repeated manual entries. I also prepared preliminary functional requirements based on the identified system needs.
+      
+      Furthermore, I started understanding the basic workflow of the proposed application and how   
+     different modules will be connected with each other. I considered how student information will be  
+     linked with BT Card records and how authorized users will manage and access the stored information.  
+     This initial planning helped me understand the overall working of the system and provided a clear   
+     idea about the features that need to be included in the upcoming design and development stages.
+
+	Outcome
+       Successfully identified the major modules and preliminary functional requirements of the proposed    
+       system. This work provides an initial understanding of the application's expected functionality and 
+       will support the upcoming stages of system design and development.
+       Management System for College Libraries as our project. The information collected during this week        
+       will help us decide the requirements and features that we need to include in our proposed system.
+
+      We also finalized the BT Card Library Management System for College Libraries as our  
+      project. The information collected during this week will help us decide the requirements and 
+      features that we need to include in our proposed system.
+
+
 

@@ -41,10 +41,51 @@ Comparison and Selection :-
 Final Selection
 After comparing these ideas, I found the BT Card Management System more suitable for our project because it focuses on the difficulties involved in maintaining BT Card and student-related library records. It also provides scope for including different features such as adding, viewing, updating, deleting and searching records. Therefore, we selected the BT Card Management System for College Libraries as our proposed project.
 
-
-
 	Outcome
 Through this task, I understood the existing manual library record management process and identified the difficulties faced while maintaining BT Card and student information. I found that searching for records, updating details, maintaining physical documents and managing a large number of entries can take additional time and effort.
 After studying these problems, I understood the need for a computerized system that can make library record management easier and more systematic. This became the basic reason for selecting the BT Card Management System for College Libraries as our project. The information collected during this week will help us decide the requirements and features that we need to include in our proposed system.
+
+
+Week 1 Group Documentation 
+ 
+Project Title: 	Group: G-14 
+BT Card Library Management System
+Institute: 	Panjabrao Deshmukh Polytechnic, Amravati 
+Department: 	Computer Engineering 
+Milestone: 	Week 1 – Project Selection and Problem Definition
+Reporting Period: 	16–30 December 2026 
+Group Members: 	Purva Mugal, Chanchal Kubade, Laxmi Belsare, Shreya Dhage  
+Project Guide: 	Ku. S. S. Patil  
+
+1.	Individual Contribution –Shreya Dhage 
+
+Assigned Responsibility: Existing System Analysis
+
+Work Completed
+During the first week, I was responsible for analysing the existing manual library record management system. The main objective was to understand how library-related information is maintained using physical registers, documents and paper-based records.
+The following activities were completed:
+
+1.	Study of Record Management: Studied how library information, including student details, BT Card information and book records, is recorded, stored, searched and updated using physical registers and documents.
+2.	Analysis of Student Information: Examined how library staff manually maintain student information such as student names, roll numbers, department details and other required information.
+3.	Study of BT Card Management: Analysed how BT Card details are recorded and maintained manually. Also studied how library staff manage card-related information and keep track of student records.
+4.	Book Issue and Return Process: Studied the procedure followed by library staff for maintaining book issue dates, expected return dates and book return information in physical registers.
+5.	Information Searching Process: Examined how library staff search for specific student details, BT Card information and book records from physical registers. Identified that searching for old records can take considerable time and effort.
+6.	Identification of Record Management Difficulties: Analysed the problems faced while maintaining and updating manual records, including excessive paperwork, time-consuming searching and difficulties in modifying existing information.
+7.	Identification of Data Errors: Studied the possibility of incorrect or duplicate entries during manual data recording. Also identified the risk of physical records being damaged, misplaced or lost.
+
+
+2.	Existing System Limitations
+After analysing the existing manual system, the following limitations were identified:
+
+1.	Time-Consuming Process: Maintaining student details, BT Card information and book records manually requires considerable time and effort from library staff.
+2.	Difficulty in Searching Records: Finding specific student information, BT Card details or book issue records from large registers is difficult and time-consuming.
+3.	Inconvenient Record Updating: Making changes to existing information requires manual modifications in registers, which can be inconvenient and may create confusion.
+4.	Possibility of Errors and Duplicate Entries: Manual data entry may result in spelling mistakes, incorrect information or duplicate records, which can affect the accuracy of library data.
+5.	Storage and Maintenance Problems: Physical registers and documents require proper storage space and regular maintenance. They may also become damaged or misplaced over time.
+6.	Lack of Centralized Information: Information is maintained in different registers and documents, making it difficult for library staff to access all required details in one place.
+
+3.	Outcome
+The existing manual library management system was successfully studied and analysed. The analysis helped identify the major problems associated with maintaining student information, BT Card details and book issue and return records manually.
+The identified limitations highlighted the need for a computerized system that can make record management easier, faster and more organized. This analysis provided a foundation for understanding the requirements and planning the development of the proposed BT Card Library Management System.
 
 

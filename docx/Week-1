@@ -110,5 +110,25 @@ Additionally, I identified the requirement for a search facility that will allow
       project. The information collected during this week will help us decide the requirements and 
       features that we need to include in our proposed system.
 
+Member - 4
+      1.	Individual Contribution – Chanchal Kubade 
+1.	Task Assigned: Project Scope, Objectives and Documentation
+
+	Work Completed
+
+During the first week, I focused on defining the preliminary scope, objectives and expected outcomes of the BT Card Library Management System. I studied the overall purpose of the project and identified how the proposed web-based application can improve the existing manual record management process.
+
+The primary objective of the project is to reduce manual paperwork, save time and improve the efficiency of maintaining BT Card and student information. The proposed system aims to provide convenient facilities for adding, updating, deleting and searching records while minimizing errors associated with manual data entry. It will also support centralized management of student information, BT Card details and related book issue and return records.
+
+I also worked on identifying the preliminary scope of the application and its intended users. The proposed system will primarily be used by authorized library staff for managing and maintaining records. Additionally, I studied the basic workflow of the application, starting from user login and accessing different modules to managing BT Card records, maintaining student information and retrieving the required data.
+
+As part of my documentation responsibility, I organized the initial project information and prepared a basic structure for maintaining project-related documentation and weekly progress reports. This will help ensure consistency and proper organization throughout the development process.
+
+I identified the major modules, including BT Card Management, Student Information Management, Book Issue and Return Management, and Report Management. I also studied the basic application workflow, user login, dashboard navigation and prepared the initial project documentation structure.
+	Outcome
+Successfully defined the preliminary project scope and objectives and prepared the initial documentation framework. The work completed during this week will provide direction for the upcoming requirement analysis, system design and development phases. 
+Also gained an understanding of centralized data management, student information handling, BT Card record maintenance and book issue and return tracking. Identified the role of authorized library staff and understood the basic workflow of the application, including login and dashboard navigation. The initial documentation structure was also established to maintain proper project information and track future development activities. Overall, this week's work provided a strong foundation for the upcoming requirement analysis, system design and implementation phases.
+
+
 
 
